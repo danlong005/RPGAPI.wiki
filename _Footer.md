@@ -1,0 +1,1 @@
+Generated from [ApiDocumentation.md](https://github.com/danlong005/RPGAPI/blob/main/ApiDocumentation.md) by `docs/build.py`: change it there, not here. Also as a [web page with a sidebar](https://github.com/danlong005/RPGAPI/blob/main/docs/index.html).
