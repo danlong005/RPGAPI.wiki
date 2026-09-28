@@ -22,6 +22,7 @@ the values, before `RPGAPI_start`.
 | `security_headers`, `content_security_policy` | [RPGAPI_setSecurityHeaders](#rpgapi_setsecurityheaders) | off |
 | `compression`, `compression_threshold` | [RPGAPI_setCompression](#rpgapi_setcompression) | off; 1024 bytes |
 | `views_directory`, `views_library` | [RPGAPI_setViews](#rpgapi_setviews) | the job's current directory; the app's library |
+| `views_layout` | [RPGAPI_setLayout](#rpgapi_setlayout) | none |
 | `routes`, `middlewares` | the route procedures and [RPGAPI_setMiddleware](#rpgapi_setmiddleware) | up to 250 routes, 100 middleware |
 | `socket_descriptor`, `return_socket_descriptor` | RPGAPI | |
 
@@ -67,6 +68,7 @@ dcl-ds RPGAPI_App qualified template;
    compression_threshold int(10:0);
    views_directory varchar(1024);
    views_library char(10);
+   views_layout varchar(1024);
 end-ds;
 ```
 </details>
@@ -415,4 +417,18 @@ app's program when left out).
 ```rpgle
 RPGAPI_setViews(app : '/home/me/myapp/views');
 RPGAPI_setViews(app : '/home/me/myapp/views' : 'MYVIEWS');
+```
+
+## RPGAPI_setLayout
+```rpgle
+RPGAPI_setLayout(app : template)
+```
+The [layout](Views#layouts) every view rendered with
+[RPGAPI_render](Response#rpgapi_render) is written into: a template (`varchar(1024)`)
+that writes the page around the view, such as its head, navigation and
+footer. `''` for none, the default. A view picks another, or none, with
+`<%@ layout('...') %>`.
+
+```rpgle
+RPGAPI_setLayout(app : 'layout.erpg');
 ```

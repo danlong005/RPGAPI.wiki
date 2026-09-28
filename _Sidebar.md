@@ -28,6 +28,7 @@
 - [RPGAPI_setTlsApplication](Application#rpgapi_settlsapplication)
 - [RPGAPI_setTlsKeystore](Application#rpgapi_settlskeystore)
 - [RPGAPI_setViews](Application#rpgapi_setviews)
+- [RPGAPI_setLayout](Application#rpgapi_setlayout)
 
 **[Request](Request)**
 - [RPGAPI_Request](Request#rpgapi_request)
@@ -70,6 +71,8 @@
 - [Tags](Views#tags)
 - [RPGAPI_data](Views#rpgapi_data)
 - [RPGAPI_include](Views#rpgapi_include)
+- [Layouts](Views#layouts)
+- [RPGAPI_body](Views#rpgapi_body)
 - [Where views are compiled](Views#where-views-are-compiled)
 - [ERPG](Views#erpg)
 - [When a view is wrong](Views#when-a-view-is-wrong)
